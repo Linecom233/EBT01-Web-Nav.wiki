@@ -1,0 +1,13 @@
+==Welcome==
+Welcome to the EBT01-Web-Nav wiki!
+==Downloading Source==
+You can download the source at Github and [[Gitee|https://gitee.com/myEBT01/EBT01-Web-Nav]]
+==Creating Server==
+You can use like IIS, Apache, nginx.
+
+These Web server must support PHP
+==Browse the site==
+Must use browser witch supported HTML5.
+==Language Switch==
+This page also provide in [[CHS:Home|中文(简体)]]
+
