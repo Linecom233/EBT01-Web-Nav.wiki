@@ -1,0 +1,15 @@
+==欢迎==
+欢迎来到 EBT01网址导航 的百科!
+==下载源代码==
+你可以在 Github和[[Gitee|https://gitee.com/myEBT01/EBT01-Web-Nav]]上下载源代码
+==创建Vhost==
+你可以使用IIS、Apache、Nginx等Web服务器
+
+这些服务器必须支持PHP
+==访问网站==
+不推荐使用IE访问
+
+其他浏览器必须支持HTML5
+==Language Switch==
+中文(简体) [[Home|English]]
+
